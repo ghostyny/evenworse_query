@@ -422,10 +422,10 @@ path (including failures), through a `defer`.
 <array><string>__APP_GROUP_ID__</string></array>
 ```
 
-The group name is a **placeholder / example**. It need not be
-`group.com.sptm-lab.sbx` or any particular id, and this repository makes no use
-of that id: the only requirement is that the id matches an app group in the
-app's provisioning profile and container. `build.sh` substitutes `$APP_GROUP`.
+The group name is a **placeholder / example**. No particular id is required,
+and this repository references none: the only requirement is that the id
+matches an app group in the app's provisioning profile and container.
+`build.sh` substitutes `$APP_GROUP`.
 
 **`com.apple.security.app-sandbox`: [I], unverified which value the original
 run used.**
@@ -450,7 +450,7 @@ run used.**
 * `ContainerManagerCommon` and `libsystem_containermanager` from the `24A446`
   and `24B156` dyld shared-cache images (addresses in §2–§4) **[O]**.
 * The campaign static root-cause writeup and the device reach receipt
-  (`sptm-lab`, 2026-12-11), from which §4 and §5.1 are derived **[O]**.
+  (internal, 2026-12-11), from which §4 and §5.1 are derived **[O]**.
 * The campaign client `JBApp/SandboxProbes.swift` (`sbmcm wq`), which this PoC
   reduces to its minimum. No code is shared with it.
 
