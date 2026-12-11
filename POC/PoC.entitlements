@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The only entitlement the primitive needs: one app group that this app
+	     owns. The name is a placeholder; build.sh substitutes it from
+	     $APP_GROUP, and the id must match an app group in your provisioning
+	     profile. Nothing here is container-specific: no private entitlement is
+	     required, which is the point of the bug. -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>__APP_GROUP_ID__</string>
+	</array>
+
+	<!-- com.apple.security.app-sandbox: unverified which value the original
+	     device run used. See README "Entitlements" for the argument and the
+	     two candidate values. Set it to what your profile provides. -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+</dict>
+</plist>

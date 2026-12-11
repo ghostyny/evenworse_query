@@ -1,0 +1,32 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+xcuserdata/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# Compiled output
+*.o
+*.dylib
+*.a
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.abi.json
+
+# Signing artifacts
+*.mobileprovision
+*.p12
+*.cer
+*.der
+*.ipa
+*_entitlements.plist.generated
+
+# macOS
+.DS_Store
